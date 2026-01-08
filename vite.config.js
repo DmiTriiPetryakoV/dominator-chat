@@ -3,8 +3,10 @@ import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
   plugins: [vue()],
-  base: '/dominant-chat-landing/',
+  // ВАЖНО: Укажи название твоего репозитория
+  base: '/dominator-chat/',
   build: {
-    outDir: 'dist'
+    outDir: 'dist',
+    emptyOutDir: true
   }
 })
