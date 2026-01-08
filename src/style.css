@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif !important;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+:root{
+  --background:#030305;
+  --accent:#6a11cb;
+  --secondary:#2575fc;
+  --text:#ffffff;
+  --border:#d7d7d7da;
+  --bg-chat:#6075b592;
+  --opacity:#87878799;
+}
+
